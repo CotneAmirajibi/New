@@ -1,2 +1,2 @@
 # AboutMe
-My Name Is Cotne and i have some experience working with HTML, CSS, C
+My Name Is Cotne and I have some experience working with HTML, CSS, C
